@@ -14,6 +14,7 @@ import CarryBasisHealthPanel from '@/components/crypto/cockpit/CarryBasisHealthP
 import PnlAttributionPanel from '@/components/crypto/cockpit/PnlAttributionPanel';
 import AgentSkillsDashboard from '@/components/crypto/cockpit/AgentSkillsDashboard';
 import LawsOfTheGameCard from '@/components/crypto/cockpit/LawsOfTheGameCard';
+import ResearchVerdictsCard from '@/components/crypto/cockpit/ResearchVerdictsCard';
 import M15SignalsGrid from '@/components/crypto/cockpit/M15SignalsGrid';
 import M15StrategiesBankCard from '@/components/crypto/cockpit/M15StrategiesBankCard';
 import { M15TraderCard } from '@/components/crypto/m15/M15TraderCard';
@@ -154,6 +155,7 @@ export default function CryptoPage() {
             <AgentSkillsDashboard />
           </div>
           <LawsOfTheGameCard />
+          <ResearchVerdictsCard />
         </section>
 
         {error && (
